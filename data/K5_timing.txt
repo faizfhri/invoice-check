@@ -1,0 +1,31 @@
+============================================================
+LAPORAN EVALUASI LENGKAP
+Konfigurasi : K6 | Few-Shot Tekstual | Two-Pass | Qwen3-VL-8B
+Model       : qwen3-vl-8b
+Dataset     : ../datasetlengkap
+Total file  : 400
+File valid  : 400
+File error  : 0
+Mulai       : 2026-06-08 23:17:24
+Selesai     : 2026-06-08 23:45:03
+Durasi      : 27.6 menit
+============================================================
+
+RINGKASAN DATASET
+----------------------------------------
+  kelas_1: 99 file [GT Meterai=1, GT TTD=1]
+  kelas_2: 101 file [GT Meterai=0, GT TTD=1]
+  kelas_3: 100 file [GT Meterai=1, GT TTD=0]
+  kelas_4: 100 file [GT Meterai=0, GT TTD=0]
+
+INFERENCE TIME STATISTICS
+----------------------------------------
+  Total API calls   : 1088
+  Total waktu       : 1581.87 detik (26.4 menit)
+  Rata-rata/call    : 1.454 detik
+  Min               : 1.180 detik
+  Max               : 19.885 detik
+  P50 (median)      : 1.419 detik
+  P90               : 1.570 detik
+  P95               : 1.652 detik
+  Rata-rata/file    : 3.955 detik

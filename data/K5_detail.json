@@ -1,0 +1,8354 @@
+[
+ {
+  "file": "invoice_001.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_002.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_003.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_004.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_005.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_006.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_007.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_008.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_009.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_010.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_011.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_012.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_013.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_014.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_015.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_016.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_017.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_018.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_019.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_020.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_021.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_022.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_023.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_024.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_025.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_026.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_027.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_028.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_029.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_030.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_031.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_032.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_033.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_034.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_035.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_036.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_037.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_038.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_039.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_040.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_041.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_042.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_043.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_044.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_045.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_046.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_047.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_048.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_049.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_050.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_051.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_052.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_053.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_054.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_055.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_056.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_057.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_058.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_059.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_060.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_061.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_062.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_063.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_064.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_065.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_066.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_067.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_068.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_069.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_070.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_071.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_072.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_073.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_074.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_075.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_076.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_078.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_079.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_080.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_081.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_082.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_083.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_084.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_085.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_086.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_088.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_089.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_090.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_091.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_092.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_093.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_094.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_095.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_096.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_097.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_098.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_099.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_100.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_101.pdf",
+  "kelas": "kelas_1",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_001.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_002.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_003.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_004.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_005.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_006.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_007.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_008.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_009.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_010.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_011.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_012.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_013.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_014.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_015.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_016.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_017.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_018.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_019.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_020.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_021.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_022.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_023.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_024.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_025.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_026.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_027.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_028.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_029.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_030.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_031.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_032.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_033.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_034.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_035.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_036.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_037.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_038.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_039.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_040.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_041.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_042.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_043.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_044.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_045.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_046.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_047.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_048.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_049.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_050.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_051.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_052.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_053.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_054.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_055.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_056.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_057.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_058.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_059.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_060.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_061.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_062.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_063.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_064.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_065.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_066.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_067.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_068.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_069.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_070.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_071.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_072.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_073.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_074.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_075.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_076.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_077.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_078.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_079.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_080.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_081.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_082.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_083.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_084.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_085.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_086.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_087.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_088.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_089.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_090.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_091.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_092.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_093.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_094.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_095.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_096.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_097.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_098.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_099.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_100.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_101.pdf",
+  "kelas": "kelas_2",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_001.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_002.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_003.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_004.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_005.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_006.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_007.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_008.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_009.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_010.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_011.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_012.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_013.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_014.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_015.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_016.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_017.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_018.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_019.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_020.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_021.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_022.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_023.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_024.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_025.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_026.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_027.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_028.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_029.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_030.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_031.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_032.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_033.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_034.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_035.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_037.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_038.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_039.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_040.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_041.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_042.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_043.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_044.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_045.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_046.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_047.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_048.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_049.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_050.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_051.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_052.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_053.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_054.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_055.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_056.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_057.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_058.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_059.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_060.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_061.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_062.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_063.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_064.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_065.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_066.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_067.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_068.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_069.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_070.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_071.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_072.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_073.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_074.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_075.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_076.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_077.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_078.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_079.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_080.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_081.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_082.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_083.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_084.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_085.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_086.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_087.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_088.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_089.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_090.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_091.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_092.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_093.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_094.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_095.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_096.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_097.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_098.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_099.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_100.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_101.pdf",
+  "kelas": "kelas_3",
+  "aggregated": {
+   "meterai_prediksi": 1,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 1,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_001.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_002.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_003.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_004.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_005.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_006.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_007.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_008.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_009.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_010.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_011.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_012.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_013.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_014.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_015.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_016.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_017.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_018.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_019.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_020.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_021.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_022.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_023.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_024.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_025.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_026.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_027.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_028.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_029.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_030.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_032.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_033.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_034.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_035.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_036.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_037.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_038.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_039.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_040.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_041.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_042.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_043.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_044.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_045.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_046.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_047.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_048.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_049.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_050.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_051.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_052.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_053.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_054.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_055.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_056.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_057.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_058.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_059.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_060.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_061.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_062.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_063.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_064.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_065.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_066.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_067.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_068.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_069.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_070.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_071.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_072.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_073.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_074.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_075.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_076.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_077.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_078.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_079.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_080.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_081.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_082.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_083.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_084.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_085.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_086.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 2,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 3,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 4,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 5,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_087.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_088.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_089.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_090.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_091.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_092.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_093.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 1
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_094.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_095.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_096.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_097.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_098.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_099.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_100.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   },
+   {
+    "page": 1,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "invoice_101.pdf",
+  "kelas": "kelas_4",
+  "aggregated": {
+   "meterai_prediksi": 0,
+   "ttd_prediksi": 0
+  },
+  "page_by_page": [
+   {
+    "page": 0,
+    "raw": "METERAI: Tidak Ada\nTANDA TANGAN: Tidak Ada",
+    "parsed": {
+     "meterai_prediksi": 0,
+     "ttd_prediksi": 0
+    }
+   }
+  ]
+ }
+]

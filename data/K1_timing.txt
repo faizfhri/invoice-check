@@ -1,0 +1,33 @@
+============================================================
+LAPORAN EVALUASI LENGKAP
+Konfigurasi : K1 | Zero-Shot | One-Pass | Qwen2.5-VL-7B-Instruct
+Model       : qwen2.5-vl-7b-instruct
+Skema       : One-Pass (1 API call per halaman)
+Prompting   : Zero-Shot (tanpa contoh)
+Dataset     : ../datasetlengkap
+Total file  : 400
+File valid  : 400
+File error  : 0
+Mulai       : 2026-06-08 20:54:37
+Selesai     : 2026-06-08 21:19:35
+Durasi      : 25.0 menit
+============================================================
+
+RINGKASAN DATASET
+----------------------------------------
+  kelas_1: 99 file [GT Meterai=1, GT TTD=1]
+  kelas_2: 101 file [GT Meterai=0, GT TTD=1]
+  kelas_3: 100 file [GT Meterai=1, GT TTD=0]
+  kelas_4: 100 file [GT Meterai=0, GT TTD=0]
+
+INFERENCE TIME STATISTICS
+----------------------------------------
+  Total API calls   : 544 (1 call/halaman)
+  Total waktu       : 1416.27 detik (23.6 menit)
+  Rata-rata/call    : 2.603 detik
+  Min               : 1.516 detik
+  Max               : 27.335 detik
+  P50 (median)      : 2.414 detik
+  P90               : 3.134 detik
+  P95               : 3.575 detik
+  Rata-rata/file    : 3.541 detik
