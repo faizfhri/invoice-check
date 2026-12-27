@@ -2,13 +2,13 @@
 
 Can AI check that an invoice has its duty stamp (*meterai*) and signature? For my undergraduate thesis, I tested whether vision-language models could do this without any training, using only instructions.
 
-This repo has the code for the five setups I compared, and a Streamlit dashboard to explore the results.
+This repo has the code for the five setups I compared, and the original Streamlit dashboard, which you can run on your computer.
 
-**[Read about the project](https://faizfahri.dev/projects/invoice-check/)**
+**[Try the demo](https://faizfahri.dev/demo/invoice-check/)** · **[Read about the project](https://faizfahri.dev/projects/invoice-check/)**
 
 ![Dashboard with the main results and the mix of test invoices](images/dashboard.png)
 
-*The dashboard is in Indonesian.*
+*This is the original dashboard, in Indonesian. The demo on my site is in English.*
 
 ## Results
 
